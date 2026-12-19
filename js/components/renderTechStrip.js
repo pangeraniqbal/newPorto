@@ -37,7 +37,6 @@ export function renderTechStrip(container, data) {
     .join('');
 
   container.innerHTML = `
-    <!-- Desktop & Tablet (>= 768px): Full-Screen Pinned Horizontal Scroll Stage -->
     <div
       id="tech-stage"
       class="hidden md:flex items-center w-full h-screen min-h-screen overflow-x-clip"
@@ -65,7 +64,6 @@ export function renderTechStrip(container, data) {
       </div>
     </div>
 
-    <!-- Mobile (< 768px): Static Vertical Stack with Symmetrical 3x2 Grid -->
     <div
       id="tech-mobile"
       class="md:hidden min-h-fit w-full max-w-[1840px] mx-auto px-6 py-20 flex flex-col items-center justify-center"

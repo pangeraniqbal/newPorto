@@ -69,9 +69,7 @@ function createJourneyItemMarkup(item, pushpinImage) {
         aria-hidden="true"
       ></span>
 
-      <!-- Outer wrapper reserved for GSAP scroll animation -->
       <div class="journey-photo-wrapper order-1 ${photoOrderClass} w-full max-w-[320px] sm:max-w-[360px] lg:max-w-[345px] xl:max-w-[395px] 2xl:max-w-[460px]">
-        <!-- Inner card handles static subtle tilt & smooth straighten on hover -->
         <div class="relative rotate-0 ${photoTiltClass} transition-transform duration-500 ease-out">
           <img
             src="${item.image}"
@@ -90,7 +88,6 @@ function createJourneyItemMarkup(item, pushpinImage) {
         </div>
       </div>
 
-      <!-- Outer text wrapper reserved for GSAP scroll animation -->
       <div class="journey-text-wrapper order-2 ${textOrderClass} text-left w-full max-w-[470px] xl:max-w-[530px] 2xl:max-w-[610px]">
         <h3 class="font-bold text-ink leading-[1.12] text-[clamp(1.35rem,2.4vw,3.05rem)]">
           ${item.title}
@@ -147,7 +144,6 @@ export function renderJourney(container, data) {
         id="journey-timeline"
         class="relative mt-12 sm:mt-16 lg:mt-20 lg:pt-8 lg:pb-16"
       >
-        <!-- Desktop Center Curved SVG Timeline -->
         <div
           class="hidden lg:flex justify-center pointer-events-none select-none absolute left-1/2 -translate-x-1/2 top-0 bottom-0"
           aria-hidden="true"
@@ -155,14 +151,12 @@ export function renderJourney(container, data) {
           ${createDesktopCurveSvgMarkup()}
         </div>
 
-        <!-- Mobile Left Straight Vertical Line -->
         <div
           id="journey-mobile-line"
           class="lg:hidden pointer-events-none absolute left-[9px] top-2 bottom-2 w-[2.5px] bg-ink rounded-full"
           aria-hidden="true"
         ></div>
 
-        <!-- 4 Uniform-Row Milestones -->
         <div class="relative z-10 flex flex-col gap-12 sm:gap-16 lg:grid lg:grid-rows-4 lg:gap-y-24 xl:gap-y-28">
           ${itemsMarkup}
         </div>

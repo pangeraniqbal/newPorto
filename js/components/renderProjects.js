@@ -85,7 +85,6 @@ export function renderProjects(container, projects) {
 
   container.innerHTML = `
     <div class="w-full max-w-[1840px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16 2xl:px-[7.5%] py-16 sm:py-20 lg:py-0">
-      <!-- Desktop Layout: Sticky Left Column (h-screen centered) + Scrolling Right Panels (min-h-screen each) -->
       <div class="hidden lg:grid lg:grid-cols-12 lg:gap-10 xl:gap-14 items-start">
         <div class="lg:col-span-6 sticky top-0 h-screen flex flex-col justify-center">
           <div id="project-active-panel" class="w-full max-w-[480px] xl:max-w-[540px] 2xl:max-w-[600px]" aria-live="polite">
@@ -126,7 +125,6 @@ export function renderProjects(container, projects) {
         </div>
       </div>
 
-      <!-- Mobile & Tablet Layout: Standard Vertical Stacked Cards -->
       <div class="flex flex-col gap-12 sm:gap-16 lg:hidden">
         ${mobileCardsMarkup}
       </div>

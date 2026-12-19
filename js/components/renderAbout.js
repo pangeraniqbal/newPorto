@@ -63,11 +63,8 @@ export function renderAbout(container, about, socials) {
           </div>
 
           <div class="lg:col-span-6 relative flex justify-center lg:justify-end self-end">
-            <!-- Layer 1: Outer wrapper exclusively for GSAP entrance animation -->
             <div class="about-portrait-reveal w-full max-w-[320px] sm:max-w-[380px] lg:max-w-[445px] xl:max-w-[520px] 2xl:max-w-[590px]">
-              <!-- Layer 2: Static mask & hover trigger container (overflow-hidden scoped strictly to photo box) -->
               <div class="relative overflow-hidden group cursor-pointer">
-                <!-- Layer 3: Full-torso portrait image rising smoothly on desktop hover -->
                 <img
                   src="${about.portraitImage}"
                   alt="${about.portraitAlt}"

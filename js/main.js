@@ -54,7 +54,6 @@ function initAnimations() {
   initPreloader(lenis);
   initAmbientFloat();
 
-  // Initialize ScrollTriggers strictly in top-to-bottom DOM order
   initAboutReveal();
   initTechScroll();
   initMobileTechReveal();

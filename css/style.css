@@ -1,6 +1,3 @@
-/* ==========================================================================
-   Critical Preloader Styles (loaded BEFORE Tailwind Play CDN to prevent FOUC)
-   ========================================================================== */
 html,
 body {
   margin: 0;
@@ -69,9 +66,6 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-/* ==========================================================================
-   Subtle Grid Background & Visual Utilities (outside Tailwind defaults)
-   ========================================================================== */
 .bg-grid-pattern {
   background-image:
     linear-gradient(to right, rgba(35, 35, 35, 0.055) 1px, transparent 1px),
@@ -124,16 +118,12 @@ body {
   );
 }
 
-/* Prevent sticky footer clipping on short viewports */
 @media (max-height: 700px) {
   .site-footer {
     position: relative !important;
   }
 }
 
-/* ==========================================================================
-   Lenis Smooth Scroll Base Rules (never use overflow: hidden on html/body)
-   ========================================================================== */
 html.lenis,
 html.lenis body {
   height: auto;

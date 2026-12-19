@@ -35,7 +35,6 @@ export function initTechScroll() {
       },
     });
 
-    // 85% scroll progress: slide TECHNOLOGIES out left & 6 logos into exact center
     timeline.fromTo(
       track,
       { x: getStartX },
@@ -46,7 +45,6 @@ export function initTechScroll() {
       }
     );
 
-    // 15% scroll progress: brief resting hold with all 6 logos centered before releasing pin
     timeline.to({}, { duration: 0.15 });
   });
 }
